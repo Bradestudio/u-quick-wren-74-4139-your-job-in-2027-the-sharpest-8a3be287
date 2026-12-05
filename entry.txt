@@ -1,0 +1,1 @@
+By 2027, AI will write the code, review the code, and merge the code — and I will still take the blame when production breaks.
